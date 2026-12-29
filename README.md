@@ -552,6 +552,7 @@ A growing set of community-developed and maintained servers demonstrates various
 - **[xctools](https://github.com/nzrsky/xctools-mcp-server)** - 🍎 MCP server for Xcode's xctrace, xcrun, xcodebuild.
 - **[YouTube](https://github.com/anaisbetts/mcp-youtube)** - Fetch YouTube subtitles
 - **[Yuga Planner](https://github.com/blackopsrepl/yuga-planner)** - AI Task schedule planning with LLamaIndex and Timefold: breaks down a task description and schedules it around an existing calendar
+- [pdfua-audit](https://github.com/valerlabs/pdfua-audit) - Offline-first Python CLI & stdio MCP server for pre-auditing local or webpage PDFs against PDF/UA-1 (ISO 14289-1), ADA Title II, and EU EAA accessibility blockers.
 
 ## Clients
 
